@@ -1,0 +1,14 @@
+name: SHow
+
+on:
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  myjob:
+    runs-on: ubuntu-latest
+
+    steps:
+      - run: echo ${{ secrets.CR_PAT }}
+    
